@@ -2,7 +2,11 @@
 
 Un modo de juego nuevo: oleadas infinitas de noche, cada vez más fuertes. Al superar cada oleada eliges una de 3 mejoras. Los textos están en español.
 
-**[Descargar la última versión](../../releases/latest)**
+## Descargar
+
+**[⬇ Descargar Apocalipsis.dll (última versión)](../../releases/latest/download/Apocalipsis.dll)**
+
+También puedes ver [todas las versiones](../../releases). El archivo solo no basta: sigue los pasos de [Instalar](#instalar).
 
 ## Cómo se juega
 
@@ -21,7 +25,7 @@ Necesitas **PvZ Fusion 4.2** para PC. El juego no viene incluido.
 2. Instala el [runtime de .NET 6](https://dotnet.microsoft.com/download/dotnet/6.0) (x64).
 3. Instala [MelonLoader 0.7.3](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3) en la carpeta del juego.
 4. Descarga [CustomizeLib.MelonLoader 4.2.0-ml.1](https://github.com/Hubtech280/CustomizeLib.Melonloader/releases/tag/v4.2.0-ml.1), descomprime el `.zip` y pon `CustomizeLib.MelonLoader.dll` en la carpeta `Mods`.
-5. Descarga `Apocalipsis.dll` de [Releases](../../releases/latest) y ponlo también en `Mods`.
+5. Descarga [`Apocalipsis.dll`](../../releases/latest/download/Apocalipsis.dll) y ponlo también en `Mods`.
 6. Abre el juego. La primera vez tarda más.
 
 El nivel está en el menú de desafíos (挑战模式), dentro de los niveles de mods (二创关卡).
